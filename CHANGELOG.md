@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.2 - 2026-12-01
+This release of demeuk enables lazy imports when using Python 3.15, improving initialization time by almost half! ([View pull request](https://github.com/NetherlandsForensicInstitute/demeuk/pull/84))
+
+## 5.0.1 - 2026-11-18
+This is a small hotfix to fix a packaging/publishing issue.
+
 ## 5.0.0 - 2026-11-18
 Welcome to the release of demeuk 5.0.0! This version reworks most of the internals of demeuk, moving to a modular pipeline structure from a static fixed-order pipeline. Most of the changes are to the inner workings of the program, so demeuk works just as it did before. Some command-line flags are added and some optimizations introduced. Furthermore many small bugs are now fixed.
 ### Major changes
