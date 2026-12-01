@@ -63,6 +63,10 @@ For ParamModule implementations, you need to return a ``HelpInfoParam`` from ``g
 and you can access the parameter inside ``run()`` with ``self.param``.
 
 
+Importing
+^^^^^^^^^
+Note that in Python 3.15, demeuk imports modules lazily. Therefore if there are issues with certain modules or dependencies, these will complain
+on first run instead of on startup.
 
 Advanced modules
 ----------------
