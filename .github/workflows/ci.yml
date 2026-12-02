@@ -99,7 +99,8 @@ jobs:
             echo "::error::Tag '$TAG' does not match the expected format vMAJOR.MINOR.PATCH"
             exit 1
           fi
-
+          
+          TAG_VERSION="${TAG#v}"
           PROJECT_VERSION=$(pdm show --version)
 
           echo "Git tag version: $TAG_VERSION"
