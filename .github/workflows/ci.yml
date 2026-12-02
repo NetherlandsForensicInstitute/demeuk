@@ -100,7 +100,7 @@ jobs:
             exit 1
           fi
 
-          PROJECT_VERSION=$(python -c "import demeuk.demeuk; print(demeuk.demeuk.get_version())")
+          PROJECT_VERSION=$(pdm show --version)
 
           echo "Git tag version: $TAG_VERSION"
           echo "Project version: $PROJECT_VERSION"
